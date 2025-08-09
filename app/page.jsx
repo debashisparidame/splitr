@@ -17,6 +17,15 @@ export default function LandingPage() {
             Split expenses. Simplify life.
           </Badge>
 
+          <div className="flex justify-center">
+            <Badge
+              variant="outline"
+              className="bg-red-500 text-white flex px-3 py-1 rounded-full text-sm"
+            >
+              Code With Deb
+            </Badge>
+          </div>
+
           <h1 className="gradient-title mx-auto max-w-6xl text-4xl font-bold md:text-8xl">
             The smartest way to split expenses with friends
           </h1>
